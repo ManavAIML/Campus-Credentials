@@ -1,0 +1,41 @@
+class Node
+{
+    int data;
+    Node next;
+    Node(int data)
+    {
+        this.data=data;
+    }
+}
+
+void insertNodeAtFirst()
+{
+    if(start==null)
+    {
+    start=createNode();   
+    }
+    else
+    {
+        Node temp=createNode();
+        temp.next=start;
+        start=temp;
+    }
+}
+       
+void display()
+{
+    Node s=start;
+   if(s == null)
+    {
+       System.out.print("empty List");   
+    }    
+    else{
+        while(s!=null)
+       {
+        System.out.print(s.data+"->");
+       s=s.next;
+       }
+    System.out.print("null"); 
+   }
+}
+
